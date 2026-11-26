@@ -6,6 +6,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](pyproject.toml)
 [![MCP server](https://img.shields.io/badge/MCP-server-8A2BE2.svg)](https://modelcontextprotocol.io)
+[![qddfxp/task-checkpoint-mcp MCP server](https://glama.ai/mcp/servers/qddfxp/task-checkpoint-mcp/badges/score.svg)](https://glama.ai/mcp/servers/qddfxp/task-checkpoint-mcp)
 
 给长任务做"做一步、存一步"的存档：中断后新会话能接着做，做错了能退回任意一步。
 
